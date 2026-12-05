@@ -1,5 +1,5 @@
 window.FEED_DATA = {
-  "fetchedAt": "2026-10-26T07:28:00.033Z",
+  "fetchedAt": "2026-12-05T01:21:45.426Z",
   "sources": [
     {
       "id": "qiita",
@@ -32,6 +32,42 @@ window.FEED_DATA = {
     }
   ],
   "items": [
+    {
+      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
+      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "publishedAt": "2026-12-04T22:04:36.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ChatGPT Proのdotsに課金して1か月の現状レポート",
+      "url": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
+      "publishedAt": "2026-11-09T23:28:37.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "今話題の不正アクセス対象になったので、暫定対応として隔離ネットワークを作った",
+      "url": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
+      "publishedAt": "2026-10-30T11:01:59.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/74e811ebdaf24b55707d",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "生成AIでハードも作れる時代 JLCPCBで発注して19mmトラックボールを動かした",
+      "url": "https://qiita.com/tmaru-eng/items/74e811ebdaf24b55707d",
+      "publishedAt": "2026-10-30T08:51:49.000Z"
+    },
     {
       "id": "https://techblog.ap-com.co.jp/entry/2026/09/18/125500",
       "sourceId": "hatena",
@@ -458,6 +494,42 @@ window.FEED_DATA = {
   ],
   "latest": [
     {
+      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
+      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "publishedAt": "2026-12-04T22:04:36.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ChatGPT Proのdotsに課金して1か月の現状レポート",
+      "url": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
+      "publishedAt": "2026-11-09T23:28:37.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "今話題の不正アクセス対象になったので、暫定対応として隔離ネットワークを作った",
+      "url": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
+      "publishedAt": "2026-10-30T11:01:59.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/74e811ebdaf24b55707d",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "生成AIでハードも作れる時代 JLCPCBで発注して19mmトラックボールを動かした",
+      "url": "https://qiita.com/tmaru-eng/items/74e811ebdaf24b55707d",
+      "publishedAt": "2026-10-30T08:51:49.000Z"
+    },
+    {
       "id": "https://techblog.ap-com.co.jp/entry/2026/09/18/125500",
       "sourceId": "hatena",
       "sourceLabel": "はてなブログ",
@@ -528,42 +600,6 @@ window.FEED_DATA = {
       "title": "「Code Complete 第2版」を積んでる話",
       "url": "https://qiita.com/tmaru-eng/items/dacee700980f52f8d363",
       "publishedAt": "2025-12-23T23:59:20.000Z"
-    },
-    {
-      "id": "https://qiita.com/tmaru-eng/items/f08a44d20db7ca2173e9",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "「プリンシプルオブプログラミング」を積んでる話",
-      "url": "https://qiita.com/tmaru-eng/items/f08a44d20db7ca2173e9",
-      "publishedAt": "2025-12-23T23:38:48.000Z"
-    },
-    {
-      "id": "https://qiita.com/tmaru-eng/items/0f996cea09e5b8ab34ce",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "「エンジニアリングマネージャー入門」を積んでる話",
-      "url": "https://qiita.com/tmaru-eng/items/0f996cea09e5b8ab34ce",
-      "publishedAt": "2025-12-23T23:17:31.000Z"
-    },
-    {
-      "id": "https://qiita.com/tmaru-eng/items/f281a60a4991ffcc7fc1",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "「Webを支える技術」を積んでる話",
-      "url": "https://qiita.com/tmaru-eng/items/f281a60a4991ffcc7fc1",
-      "publishedAt": "2025-12-23T22:08:24.000Z"
-    },
-    {
-      "id": "https://note.com/tmaru_eng/n/n6b3cf8e3f382",
-      "sourceId": "note",
-      "sourceLabel": "note",
-      "sourceUrl": "https://note.com/tmaru_eng",
-      "title": "年末なので雑にトラックボールを語ろう！",
-      "url": "https://note.com/tmaru_eng/n/n6b3cf8e3f382",
-      "publishedAt": "2025-12-23T15:30:30.000Z"
     }
   ]
 };
