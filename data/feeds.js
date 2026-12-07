@@ -1,5 +1,5 @@
 window.FEED_DATA = {
-  "fetchedAt": "2026-12-05T01:21:45.426Z",
+  "fetchedAt": "2026-12-07T11:01:35.263Z",
   "sources": [
     {
       "id": "qiita",
