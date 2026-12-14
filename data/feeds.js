@@ -1,5 +1,5 @@
 window.FEED_DATA = {
-  "fetchedAt": "2026-12-07T11:01:35.263Z",
+  "fetchedAt": "2026-12-14T16:55:23.481Z",
   "sources": [
     {
       "id": "qiita",
@@ -33,22 +33,31 @@ window.FEED_DATA = {
   ],
   "items": [
     {
-      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
-      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
-      "publishedAt": "2026-12-04T22:04:36.000Z"
-    },
-    {
       "id": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
       "sourceId": "qiita",
       "sourceLabel": "Qiita",
       "sourceUrl": "https://qiita.com/tmaru-eng",
       "title": "ChatGPT Proのdotsに課金して1か月の現状レポート",
       "url": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
-      "publishedAt": "2026-11-09T23:28:37.000Z"
+      "publishedAt": "2026-12-14T07:19:50.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
+      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "publishedAt": "2026-12-12T22:45:06.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/5ef4860b7b94ea96e49f",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "AWS Emulatorを手元で立てて、各IaC（Terraform・CloudFormation・CDK）で実行してみた",
+      "url": "https://qiita.com/tmaru-eng/items/5ef4860b7b94ea96e49f",
+      "publishedAt": "2026-12-12T22:10:30.000Z"
     },
     {
       "id": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
@@ -494,22 +503,31 @@ window.FEED_DATA = {
   ],
   "latest": [
     {
-      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
-      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
-      "publishedAt": "2026-12-04T22:04:36.000Z"
-    },
-    {
       "id": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
       "sourceId": "qiita",
       "sourceLabel": "Qiita",
       "sourceUrl": "https://qiita.com/tmaru-eng",
       "title": "ChatGPT Proのdotsに課金して1か月の現状レポート",
       "url": "https://qiita.com/tmaru-eng/items/4ca160ddd989ee190eea",
-      "publishedAt": "2026-11-09T23:28:37.000Z"
+      "publishedAt": "2026-12-14T07:19:50.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "ClaudeとCodexの記憶を、複数端末で共有する仕組みを試してみた",
+      "url": "https://qiita.com/tmaru-eng/items/967828f9c8653d512a79",
+      "publishedAt": "2026-12-12T22:45:06.000Z"
+    },
+    {
+      "id": "https://qiita.com/tmaru-eng/items/5ef4860b7b94ea96e49f",
+      "sourceId": "qiita",
+      "sourceLabel": "Qiita",
+      "sourceUrl": "https://qiita.com/tmaru-eng",
+      "title": "AWS Emulatorを手元で立てて、各IaC（Terraform・CloudFormation・CDK）で実行してみた",
+      "url": "https://qiita.com/tmaru-eng/items/5ef4860b7b94ea96e49f",
+      "publishedAt": "2026-12-12T22:10:30.000Z"
     },
     {
       "id": "https://qiita.com/tmaru-eng/items/5b1ba1f65cc0ed9ced08",
@@ -591,15 +609,6 @@ window.FEED_DATA = {
       "title": "「Claude CodeによるAI駆動開発入門」を積んでる話",
       "url": "https://qiita.com/tmaru-eng/items/bbcb8a2f72100bd28bed",
       "publishedAt": "2025-12-24T22:08:31.000Z"
-    },
-    {
-      "id": "https://qiita.com/tmaru-eng/items/dacee700980f52f8d363",
-      "sourceId": "qiita",
-      "sourceLabel": "Qiita",
-      "sourceUrl": "https://qiita.com/tmaru-eng",
-      "title": "「Code Complete 第2版」を積んでる話",
-      "url": "https://qiita.com/tmaru-eng/items/dacee700980f52f8d363",
-      "publishedAt": "2025-12-23T23:59:20.000Z"
     }
   ]
 };

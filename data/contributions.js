@@ -1,56 +1,17 @@
 window.CONTRIB_DATA = {
-  "totalContributions": 8831,
-  "fetchedAt": "2026-12-07T11:01:32.611Z",
+  "totalContributions": 8846,
+  "fetchedAt": "2026-12-14T16:55:19.866Z",
   "source": "GitHub GraphQL viewer.contributionsCollection (private含む)",
   "mode": "viewer",
   "includesPrivateContributions": true,
   "repositories": {
     "public": 21,
-    "private": 111,
-    "total": 132
+    "private": 112,
+    "total": 133
   },
   "calendar": {
-    "totalContributions": 8831,
+    "totalContributions": 8846,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-07",
-            "contributionCount": 2,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-08",
-            "contributionCount": 16,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-09",
-            "contributionCount": 11,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-10",
-            "contributionCount": 5,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-11",
-            "contributionCount": 8,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-12",
-            "contributionCount": 52,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-13",
-            "contributionCount": 7,
-            "color": "#9be9a8"
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1927,7 +1888,7 @@ window.CONTRIB_DATA = {
         "contributionDays": [
           {
             "date": "2026-11-15",
-            "contributionCount": 177,
+            "contributionCount": 176,
             "color": "#40c463"
           },
           {
@@ -2051,6 +2012,50 @@ window.CONTRIB_DATA = {
             "date": "2026-12-07",
             "contributionCount": 10,
             "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-08",
+            "contributionCount": 5,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-09",
+            "contributionCount": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-12-10",
+            "contributionCount": 9,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-11",
+            "contributionCount": 7,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-12",
+            "contributionCount": 10,
+            "color": "#9be9a8"
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-13",
+            "contributionCount": 25,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-14",
+            "contributionCount": 61,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-15",
+            "contributionCount": 0,
+            "color": "#ebedf0"
           }
         ]
       }
